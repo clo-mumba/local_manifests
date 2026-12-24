@@ -6,6 +6,7 @@
   <project path="device/motorola/mumba" name="android_device_motorola_mumba" remote="clo-mumba" />
 
   <!-- Forks -->
+  <remove-project path="frameworks/base" />
   <remove-project path="device/qcom/sepolicy_vndr/sm8450" />
   <remove-project path="hardware/lineage/compat" />
   <remove-project path="hardware/qcom/bootctrl" />
@@ -16,6 +17,7 @@
   <remove-project path="vendor/qcom/opensource/thermal-hal" />
   <remove-project path="vendor/qcom/opensource/usb" />
   <remove-project path="vendor/qcom/opensource/vibrator" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="clo-mumba" />
   <project path="device/qcom/sepolicy_vndr/sm8450" name="android_device_qcom_sepolicy_vndr" remote="clo-mumba" revision="cnb-8450" />
   <project path="hardware/lineage/compat" name="android_hardware_lineage_compat" remote="clo-mumba" />
   <project path="hardware/qcom/bootctrl" name="android_hardware_qcom_bootctrl" remote="clo-mumba" />
