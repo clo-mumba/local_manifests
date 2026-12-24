@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="clo-mumba" fetch="https://github.com/clo-mumba" revision="lineage-24.0" />
+
+  <!-- Device -->
+  <project path="device/motorola/mumba" name="android_device_motorola_mumba" remote="clo-mumba" />
+
+  <!-- Forks -->
+  <remove-project path="device/qcom/sepolicy_vndr/sm8450" />
+  <remove-project path="hardware/lineage/compat" />
+  <remove-project path="hardware/qcom/bootctrl" />
+  <remove-project path="vendor/neoteric" />
+  <remove-project path="vendor/qcom/common" />
+  <remove-project path="vendor/qcom/opensource/softap" />
+  <remove-project path="vendor/qcom/opensource/thermal-hal" />
+  <remove-project path="vendor/qcom/opensource/usb" />
+  <remove-project path="vendor/qcom/opensource/vibrator" />
+  <project path="device/qcom/sepolicy_vndr/sm8450" name="android_device_qcom_sepolicy_vndr" remote="clo-mumba" revision="cnb-8450" />
+  <project path="hardware/lineage/compat" name="android_hardware_lineage_compat" remote="clo-mumba" />
+  <project path="hardware/qcom/bootctrl" name="android_hardware_qcom_bootctrl" remote="clo-mumba" />
+  <project path="vendor/neoteric" name="android_vendor_neoteric" remote="clo-mumba" />
+  <project path="vendor/qcom/common" name="proprietary_vendor_qcom_common" remote="clo-mumba" />
+  <project path="vendor/qcom/opensource/softap" name="platform_system_qcom" remote="clo-mumba" revision="cnb" />
+  <project path="vendor/qcom/opensource/thermal-hal" name="android_hardware_qcom_thermal" remote="clo-mumba" />
+  <project path="vendor/qcom/opensource/usb" name="android_vendor_qcom_opensource_usb" remote="clo-mumba">
+    <linkfile src="vendor_product.mk" dest="vendor/qcom/defs/product-defs/vendor/usb_vendor_product.mk" />
+  </project>
+  <project path="vendor/qcom/opensource/vibrator" name="android_vendor_qcom-opensource_vibrator" remote="clo-mumba" />
+
+  <!-- sm8450-6.6 HALs -->
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/agm" name="android_vendor_qcom_opensource_agm" remote="lineage" revision="lineage-24.0-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/graphservices" name="android_vendor_qcom_opensource_audioreach-graphservices" remote="lineage" revision="lineage-24.0-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="android_vendor_qcom_opensource_arpal-lx" remote="lineage" revision="lineage-24.0-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="android_hardware_qcom_audio-ar" remote="clo-mumba" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/core" name="android_vendor_qcom_opensource_display-core" remote="lineage" revision="lineage-24.0-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display" remote="lineage" revision="lineage-24.0-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/intf" name="android_vendor_qcom_opensource_display-intf" remote="lineage" revision="lineage-24.0-caf-sm8450-6.6" />
+  <project path="vendor/qcom/opensource/audio-hal/st-hal" name="android_vendor_qcom_opensource_audio-hal_st-hal-ar" remote="lineage" revision="lineage-24.0" />
+  <project path="vendor/qcom/opensource/data-openssl" name="platform/vendor/qcom-opensource/data-openssl" remote="clo-la" revision="f1549f3c1f69f8810cc24a501cdb0ecdd3ecd93a">
+    <linkfile src="data-openssl_vendor_product.mk" dest="vendor/qcom/defs/product-defs/vendor/data-openssl_vendor_product.mk" />
+  </project>
+</manifest>
