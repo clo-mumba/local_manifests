@@ -11,6 +11,7 @@
   <remove-project path="hardware/qcom/bootctrl" />
   <remove-project path="vendor/neoteric" />
   <remove-project path="vendor/qcom/common" />
+  <remove-project path="vendor/qcom/opensource/recovery-ext" />
   <remove-project path="vendor/qcom/opensource/softap" />
   <remove-project path="vendor/qcom/opensource/thermal-hal" />
   <remove-project path="vendor/qcom/opensource/usb" />
@@ -20,6 +21,7 @@
   <project path="hardware/qcom/bootctrl" name="android_hardware_qcom_bootctrl" remote="clo-mumba" />
   <project path="vendor/neoteric" name="android_vendor_neoteric" remote="clo-mumba" />
   <project path="vendor/qcom/common" name="proprietary_vendor_qcom_common" remote="clo-mumba" />
+  <project path="vendor/qcom/opensource/recovery-ext" name="android_vendor_qcom_opensource_recovery-ext" remote="clo-mumba" />
   <project path="vendor/qcom/opensource/softap" name="platform_system_qcom" remote="clo-mumba" revision="cnb" />
   <project path="vendor/qcom/opensource/thermal-hal" name="android_hardware_qcom_thermal" remote="clo-mumba" />
   <project path="vendor/qcom/opensource/usb" name="android_vendor_qcom_opensource_usb" remote="clo-mumba">
